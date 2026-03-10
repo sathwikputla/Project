@@ -1,0 +1,6 @@
+machine: A device that performs work
+market: A place where goods are sold
+math: Study of numbers
+matrix: Rectangular arrangement of numbers
+mobile: Portable communication device
+monitor: Display screen
